@@ -1,0 +1,34 @@
+{
+  "name": "ninox-e2e-tests",
+  "version": "1.0.0",
+  "description": "E2E Test Automation Framework for Ninox Application",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:staging": "playwright test --grep @staging",
+    "test:production": "playwright test --grep @production",
+    "test:signup": "playwright test --grep @signup",
+    "report": "playwright show-report",
+    "install-browsers": "playwright install",
+    "codegen": "playwright codegen"
+  },
+  "keywords": [
+    "e2e",
+    "testing",
+    "playwright",
+    "ninox",
+    "automation"
+  ],
+  "author": "Test Automation Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "dotenv": "^16.4.5"
+  }
+}
